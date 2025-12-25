@@ -1,0 +1,9 @@
+node_modules
+backend-agent-ai/.env
+client-agent-ai/.env.example  
+client-agent-ai/.env.local  
+backend-agent-ai/dist
+backend-agent-ai/node_modules
+client-agent-ai/node_modules
+backend-agent-ai/package-lock.json
+client-agent-ai/package-lock.json
